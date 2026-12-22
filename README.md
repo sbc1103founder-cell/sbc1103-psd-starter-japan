@@ -32,6 +32,8 @@ QRコードをスキャン（またはリンクを開く）して**SBC1103スタ
 
 **Sign-up form:** https://sbc1103founder-cell.github.io/sbc1103-psd-starter/signup.html
 
+**動画を見る：** [QRコードでSBC1103に参加 — スキャン、入力、コピー、貼り付け](https://youtu.be/4etdzXAHLGg)
+
 SBC1103の作業ができる**検証済みAIエージェント**（承認を得てメールを読み書きし、スプレッドシートのディレクトリを維持し、スケジュールまたはメール到着時に確認し、ルールを記憶する）：Muse（SBC1103で検証済み）；ChatGPT Work（GmailトリガーはPlus以上）；Claude（スケジュールタスクは有料プラン）；Gemini（Tasks / Workspaceエージェント）；Microsoft Copilot Cowork（Microsoft 365 Copilotライセンス）；Manus；Perplexity Computer；Grok Bot；WorkBuddy（コンピューターを常時オンにする必要あり）。同じ能力があれば他のエージェントでも使える場合があります。ほとんどのエージェントは10分ごとではなく、1時間ごとまたはメール到着時に確認します。生成されるプロンプトは対応可能な最も近い間隔を依頼します。
 
 **ワンコピーパッケージをAIエージェントに送信した後、何が起こりますか？**
