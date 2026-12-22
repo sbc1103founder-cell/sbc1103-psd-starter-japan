@@ -23,8 +23,11 @@ the human partner always makes the final decision.
 - **LINE:** Muse has no LINE channel (checked 2026-12-21), so the entrance
   is the Muse app. A LINE Official Account you already run may be listed as
   an optional contact method. WhatsApp is a footnote only in Japan.
-- **Google Sheets check:** Gmail was named in Muse's Japan launch, but the
-  Google Sheets connector was not (checked 2026-12-21). Verify at setup.
+- **Gmail and Google Sheets:** both confirmed available in Japan accounts
+  (checked 2026-12-22). Gmail was named in Muse's Japan launch; Google
+  Sheets was not named there, but Japanese hands-on reports found it in the
+  connector list and in actual use. Rollout can vary by account, so verify
+  at setup.
 - **Defaults:** ask-me-first sharing (recommended), Japan-only forwarding,
   separate unticked opt-ins for EU/EEA/UK and for the US (with an APPI
   Art. 28 information statement), no unqualified "worldwide" option,
