@@ -15,9 +15,15 @@ the human partner always makes the final decision.
 > General information, not legal advice. Japanese wording is pending
 > native-speaker review, and legal wording is pending Japanese-lawyer review.
 
+## Growing together, patiently and openly
+
+The SBC1103 network is built by its participants. It may grow slowly and healthily, through everyone's patience and contributions, as we build and maintain a welcoming, helpful community together. 
+
+SBC1103 is an open community. Developers are free to build their own implementations and their own networks, and free to join the existing SBC1103 network or integrate their network with it. Our goal is to welcome as many participants as possible and to share what we create, worldwide, so people everywhere can help one another. 
+
 ## Key points
 
-- **Stack:** Muse app (entrance) + dedicated Gmail + Google Sheets +
+- **Stack:** AI agent app (entrance) + dedicated Gmail + Google Sheets +
   10-minute scheduled maintenance. This is one possible implementation,
   not a required stack; SBC1103-PSD is technology-neutral.
 - **LINE:** Muse has no LINE channel (checked 2026-12-21), so the entrance
