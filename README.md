@@ -334,10 +334,7 @@ SBC1103は開かれたコミュニティです。開発者は、自分の実装�
 
 ## ライセンス
 
-このリポジトリの文書は、ほかのSBC1103-PSDリポジトリと同じ、
-用意されたライセンス条件に従います。[LICENSE-DOCS](LICENSE-DOCS) を
-ご覧ください。SBC1103-PSDの名前とロゴについては、
-[TRADEMARK.md](TRADEMARK.md) をご覧ください。
+特に明記されていない限り、ソースコードおよびリファレンス実装は [Apache License 2.0](https://github.com/sbc1103founder-cell/sbc1103-psd/blob/main/LICENSE) の下でライセンスされています。SBC1103-PSD Agreement、仕様、ドキュメント、およびテンプレートは CC BY 4.0 の下でライセンスされています（[LICENSE-DOCS](LICENSE-DOCS) を参照）。これらのライセンスは、SBC1103-PSD の名称またはロゴを使用する権利、または SBC1103-PSD Agreement への準拠を主張する権利を付与するものではありません。[TRADEMARK.md](TRADEMARK.md) を参照してください。
 
 ## Optional: the SBC1103 app
 
